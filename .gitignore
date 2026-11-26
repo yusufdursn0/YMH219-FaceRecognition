@@ -480,3 +480,7 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Yuz ornekleri ve algilanan yuzler (kisisel veri, depoya yuklenmez)
+Dataset/
+DetectedFaces/
