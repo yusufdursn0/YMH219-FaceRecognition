@@ -81,4 +81,4 @@ Models/                  -> haarcascade modeli
 ## Öğrenci
 
 - **Ad Soyad:** Yusuf Dursun
-- **Öğrenci No:** _________
+- **Öğrenci No:** 230541104
